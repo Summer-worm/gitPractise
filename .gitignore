@@ -1,0 +1,9 @@
+site/
+.venv/
+*.o
+*.a
+*.so
+test_runner
+
+meself
+.vscode
